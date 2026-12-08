@@ -1,6 +1,6 @@
 # SocialMediaStats
 
-**SocialMediaStats** is a Python and Power BI project that collects mirrored social media publications from Instagram and Facebook, stores the extracted data in MongoDB, and applies AI-based sentiment, tone, and topic classification.
+**SocialMediaStats** is a Python project that collects mirrored social media publications from Instagram and Facebook, stores the extracted data in MongoDB, and applies AI-based sentiment, tone, and topic classification.
 
 The project was built as a portfolio project to explore browser automation, resumable data pipelines, MongoDB storage, Azure AI Foundry inference, and social media reporting.
 
@@ -17,7 +17,7 @@ The pipeline identifies matching publications from two Costa Rican public accoun
 - Instagram likes
 - Facebook reaction totals and types
 
-The extracted records are then classified and prepared for analysis in a Power BI dashboard.
+The extracted records are then classified and prepared for analysis.
 
 ---
 
@@ -29,7 +29,6 @@ The extracted records are then classified and prepared for analysis in a Power B
 | **Browser Automation** | Playwright with Microsoft Edge |
 | **Database** | MongoDB |
 | **AI Classification** | Azure AI Foundry / GPT-5 mini |
-| **Visualization** | Microsoft Power BI |
 | **Testing** | Python `unittest` |
 
 ---
@@ -44,7 +43,6 @@ The extracted records are then classified and prepared for analysis in a Power B
 | `social_media/storage.py` | Updates MongoDB records transactionally |
 | `social_media/label_social_media.py` | Classifies captions and comments |
 | `tests/` | Synthetic extraction and pipeline tests |
-| `dashboard/SocialMediaDashboard.pbix` | Power BI dashboard |
 | `docs/instrucciones.txt` | Original project requirements |
 
 ---
@@ -62,7 +60,6 @@ The extracted records are then classified and prepared for analysis in a Power B
   - A single tone such as sarcasm, criticism, support, anger, or hope
 - Categorizes publications by topic
 - Preserves existing labels and publication content where appropriate
-- Provides a Power BI dashboard for exploring the collected records
 
 ---
 
@@ -177,15 +174,4 @@ The existing `instagram_url` unique index is required before new records can be 
 
 ## Power BI Dashboard
 
-The dashboard is provided in:
-
-```text
-dashboard/SocialMediaDashboard.pbix
-```
-
-Open it with Microsoft Power BI Desktop and connect it to the MongoDB records or exported dataset for the required reporting environment.
-
-
----
-
-🧠 *Developed by Jafet Dixon*
+[View the SocialMediaStats dashboard](https://app.powerbi.com/view?r=eyJrIjoiMDRmMzlhNDYtZjEyYS00M2ZhLTlhZjctY2Q5Y2IyNjZjZmEzIiwidCI6IjRhYmVmM2RjLWU2OTItNGRjOC05MmViLTkxNGExZjdjMmIyMSIsImMiOjZ9)
